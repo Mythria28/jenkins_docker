@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'Mythria28/tomcat-web-app28'
+        DOCKER_IMAGE = 'my-python-app3'
         IMAGE_TAG = 'latest'
         CONTAINER_NAME = 'my-python-container'
         APP_PORT = '5000'
